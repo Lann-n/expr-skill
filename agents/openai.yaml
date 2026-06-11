@@ -1,0 +1,7 @@
+interface:
+  display_name: "前任.skill 创建器"
+  short_description: "把前任蒸馏成可持续进化的本地 AI Skill"
+  default_prompt: "Use $create-ex to distill an ex-partner into a local AI Skill from chats, photos, social posts, and narrated memories."
+
+policy:
+  allow_implicit_invocation: true

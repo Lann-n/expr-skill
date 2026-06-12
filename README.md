@@ -282,6 +282,14 @@ Use $create-ex to list all saved ex personas.
 
 ---
 
+## 原项目
+
+如果你想学习最初的设计风格、命令式交互方式和 Claude Code 版的完整表达，可以参考原项目：
+
+[therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill)
+
+---
+
 ### 写在最后
 
 人的记忆是一种不讲道理的存储介质。  
